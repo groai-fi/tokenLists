@@ -1,6 +1,6 @@
 module github.com/migratooor/tokenLists
 
-go 1.19
+go 1.24
 
 require (
 	github.com/davecgh/go-spew v1.1.1
@@ -39,7 +39,7 @@ require (
 	github.com/holiman/uint256 v1.2.3 // indirect
 	github.com/json-iterator/go v1.1.12 // indirect
 	github.com/kennygrant/sanitize v1.2.4 // indirect
-	github.com/klauspost/compress v1.17.2 // indirect
+	github.com/klauspost/compress v1.18.7 // indirect
 	github.com/logrusorgru/aurora v2.0.3+incompatible // indirect
 	github.com/mattn/go-colorable v0.1.13 // indirect
 	github.com/mattn/go-isatty v0.0.17 // indirect
