@@ -1,6 +1,6 @@
 module github.com/migratooor/tokenLists
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/davecgh/go-spew v1.1.1
@@ -65,7 +65,7 @@ require (
 	golang.org/x/net v0.21.0 // indirect
 	golang.org/x/sys v0.23.0 // indirect
 	golang.org/x/term v0.23.0 // indirect
-	golang.org/x/text v0.17.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	golang.org/x/time v0.3.0 // indirect
 	google.golang.org/appengine v1.6.7 // indirect
 	google.golang.org/protobuf v1.28.1 // indirect
